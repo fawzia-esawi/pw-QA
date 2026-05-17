@@ -93,9 +93,7 @@ const loginTestCases = [
 
             }
             else{
-            await expect(
-            page.locator(loginPage.errorMessage)
-         ).toContainText(data.error!);
+                await expect(page.locator(loginPage.errorMessage)).toContainText(data.error!);
             }
-        });
+        }) ;
      });
